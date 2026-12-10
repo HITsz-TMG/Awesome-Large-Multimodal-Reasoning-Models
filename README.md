@@ -269,6 +269,7 @@ external modules.
 
 | Name | Modality | Task | Enhancement Type | External Source | Highlight |
 |------|----------|------|------------------|-----------------|-----------|
+| [Spatial Harness](https://arxiv.org/abs/2611.11344) | T,I | Spatial Reasoning | Tools | MuJoCo Physics Engine | Compiles visual and textual constraints into an executable MuJoCo world state for closed-loop programmatic 3D reasoning and feedback. |
 | [MM-ToT](https://github.com/kyegomez/MultiModal-ToT) | T,I | Image Generation | Search Algorithm | DFS,BFS | Applies DFS and BFS to select optimal outputs. |
 | [HoT](https://arxiv.org/abs/2308.06207) | T,I | VQA | Search Algorithm | multi-hop random walks on graph | Generates linked thoughts from multimodal data in a hyperedge. |
 | [AGoT](https://arxiv.org/abs/2404.04538) | T,I | Text-Image Retrieval, VQA | Search Algorithm | prompt aggregation and prompt flow operations | Builds a graph to aggregate multi-faceted reasoning with visuals. |
