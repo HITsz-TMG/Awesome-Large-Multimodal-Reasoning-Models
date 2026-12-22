@@ -564,6 +564,7 @@ of models capable of broader multimodal integration and more advanced interactiv
 | [ShapeLLM-Omni](https://arxiv.org/abs/2506.01853) | 7B | 3D, I, T | 3D, T | Pre-trained+SFT | Text-to-3D, Image-to-3D, 3D understanding, interactive 3D editing | Uses 3D VQVAE to tokenize meshes for a unified autoregressive framework |
 | [Ming-Omni](https://arxiv.org/abs/2506.09344) | 2.8B | T, I, A, V | I, T, A | Pretrain+SFT | Multimodal understanding & generation | MoE LLM with modality-specific routers; connects specialized decoders to a frozen perception core. |
 | [BAGEL](https://arxiv.org/abs/2505.14683) | 14B (7B active) | T, I, V | I, T, V | Pretrain+CT+SFT | Multimodal understanding & generation | Unified decoder-only MoT architecture |
+| [Ψ-0.6](https://arxiv.org/abs/2610.32177) | 8B | T, I, depth, flow, pose | T, I, depth, flow, pose | Pretraining + RL | Spatial reasoning, view synthesis | Learns to alternate between language, geometry and simulated views |
 
 </div>
 </details>
