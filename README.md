@@ -507,6 +507,8 @@ ment signals, these models begin to exhibit long-horizon reasoning and adaptive 
 | [X-Reasoner](https://arxiv.org/abs/2505.03981) | Qwen2.5-VL-7B-Instruct | OpenThoughts,Orz-math,MedQA | GRPO | T,I | Generalization across domains and modalities | no release | No | Rule-base |
 | [T2I-R1](https://arxiv.org/abs/2505.00703) | Janus-Pro-7B | T2I-CompBench | GRPO | T, I | Text-to-Image Generation | Open-R1 | No | RM |
 | [VIDEO-RTS](https://arxiv.org/pdf/2507.06485) | Qwen2.5-VL-7B-Instruct | CG-Bench, 6K MCQA| GRPO | T, V | Video Understanding |TRL | No | Rule-base |
+| [GTR](https://arxiv.org/abs/2503.08525) | LLaVA-7B | 24 Points, ALFWorld | PPO | T, I | Visual Agentic Reasoning, Card Games, Embodied Tasks | - | No | Rule-base + Thought Corrector |
+| [GTR-Turbo](https://arxiv.org/abs/2512.13043) | Qwen2.5-VL | Visual Agentic Tasks | Multi-turn RL + Self-Distillation | T, I | Multi-Turn Visual Agentic Reasoning | - | No | Rule-base + Merged Checkpoint Teacher |
 </div>
 
 </details>
